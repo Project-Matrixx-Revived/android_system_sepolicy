@@ -1,5 +1,4 @@
-userdebug_or_eng(`
-  typeattribute su coredomain;
+typeattribute su coredomain;
 
   # Exempt userdebug-only coredomains from Treble labeling tests (b/493040969)
   typeattribute su treble_labeling_violators;
@@ -30,8 +29,6 @@ userdebug_or_eng(`
   typeattribute su_virtualizationmanager treble_labeling_violators;
   typeattribute su_virtmgr_crosvm treble_labeling_violators;
 
-  # su is also permissive to permit setenforce.
-  permissive su;
 
   app_domain(su)
 
@@ -144,3 +141,9 @@ userdebug_or_eng(`
   typeattribute su hal_wifi_hostapd_client;
   typeattribute su hal_wifi_supplicant_client;
 ')
+
+# su is also permissive to permit setenforce.
+permissive su;
+
+# Matrixx: su is permissive on all build types (permits setenforce)
+permissive su;
