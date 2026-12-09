@@ -1,5 +1,6 @@
 typeattribute su coredomain;
 
+userdebug_or_eng(`
   # Exempt userdebug-only coredomains from Treble labeling tests (b/493040969)
   typeattribute su treble_labeling_violators;
 
